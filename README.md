@@ -7,7 +7,7 @@ Wine/Proton.
 ## What it is
 
 PC1 is a controller-only console OS (see
-[MarwanOS](https://github.com/MarwanSummakieh/MarwanOS)). It needed a download and
+[pc1-os](https://github.com/MarwanSummakieh/pc1-os)). It needed a download and
 torrent client that works with a gamepad alone. This repository takes the GPLv3
 source of FDM Classic 3.9.7, keeps its download engine and bundled BitTorrent
 support, and adds a controller view that opens by default. Upstream history is
@@ -15,7 +15,7 @@ retained up to commit `1bd57c2f5aef2a06ba51990a876aa3632071630c` (2016), togethe
 with the original license and copyright files. It is unrelated to the closed-source
 modern FDM.
 
-MarwanOS records this repository's integrated commit and exported files in its
+pc1-os records this repository's integrated commit and exported files in its
 `pc1-components.json`.
 
 ## Features of the controller view
@@ -25,7 +25,7 @@ MarwanOS records this repository's integrated commit and exported files in its
 - Add downloads from `.torrent` files, magnet links or HTTP/HTTPS URLs, with an
   on-screen link keyboard and a review step for the save folder.
 - Folder browser with Up, This PC and Back.
-- Notifications routed to the MarwanOS system inbox
+- Notifications routed to the PC1 system inbox
   ([pc1-services](https://github.com/MarwanSummakieh/pc1-services)).
 - The classic desktop interface stays available (Start/Menu or F10) for advanced
   settings.
@@ -86,8 +86,8 @@ Do not deploy a new binary until its transfer and input checks pass.
 ## Status
 
 Part of the [PC1 project](https://github.com/users/MarwanSummakieh/projects/3).
-Organized as its own repository on 2026-10-06 from work done in MarwanOS on
-2026-10-05 (MarwanOS commit `a634e6ce3001f197524daa8cf357b160383890db`).
+Organized as its own repository on 2026-10-06 from work done in pc1-os on
+2026-10-05 (pc1-os commit `a634e6ce3001f197524daa8cf357b160383890db`).
 
 ## License
 
